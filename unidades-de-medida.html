@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidades de Medida</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            background-color: beige;
+        }
+
+        #container {
+            border: dashed 2px #999;
+            margin-block-end: 20px;
+            padding: 10px;
+            background-color: white;
+        }
+
+        .caixa {
+            background-color: #007bff;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 50px;
+            margin-block-end: 10px;
+        }
+
+        .exemplo-pixels { width: 250px; }
+
+        .exemplo-porcentagem { width: 50%; }
+
+        .exemplo-rem { width: 20rem; }
+
+        .exemplo-vw { width: 50vw; }
+
+        .exemplo-vh { height: 50vh; }
+
+        .exemplo-em { width: 10em; }
+        .container-2 { font-size: 50px; }
+
+    </style>
+</head>
+<body>
+    <h1>Comparando as diferentes unidades de medida</h1>
+    <hr>
+    <div id="container">
+        <p><i>Este é o elemento <b>PAI</b></i></p>
+        
+        <div class="caixa exemplo-pixels">
+            <p>Aqui usamos <b>pixels</b></p></div>
+        <div class="caixa exemplo-porcentagem">
+            <p>Aqui usamos <b>porcentagem</b></p></div>
+        <div class="caixa exemplo-rem">
+            <p>Aqui usamos <b>REM</b></p></div>
+        <div class="caixa exemplo-vw">
+            <p>Aqui usamos <b>VW</b></p></div>
+        <div class="container-2">
+            <div class="caixa exemplo-em">
+                <p>Aqui usamos <b>EM</b></p>
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="caixa exemplo-vh">
+        <p>Aqui usamos <b>VH</b></p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variaveis no CSS</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+
+        :root {
+            --cor-primaria: red;
+            --cor-secundaria: #03dac6;
+            --cor-fundo: #f7e2e2;
+            --cor-text: #333;
+            --espacamento-padrao: 1rem;
+            --raio-borda: 8px;
+        }
+
+        body {
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .explicacao {
+            --cor-primaria: orange;
+            background-color: white;
+            padding: var(--espacamento-padrao);
+        }
+
+        h1 {
+            color: var(--cor-primaria)
+        }
+
+        h2, a {
+            color: var(--cor-primaria)
+        }
+
+        h2 {
+            background-color: var(--cor-fundo);
+            padding: var(--espacamento-padrao);
+            border-radius: var(--raio-borda);
+        }
+
+        a {
+            background-color: var(--cor-secundaria);
+            text-decoration: none;
+            padding-inline: var(--espacamento-padrao);
+            border-radius: var(--raio-borda);
+        }
+    </style>
+</head>
+<body>
+    <h1>Trabalhando com variáveis</h1>
+    <div class="explicacao">
+        <h2>O poder das variáveis</h2>
+        <p>As variáveis (ou Custom Properties) tornam o código CSS mais fácil de manter e organizar, principalmente quando se precisa mudar aspectos visuais de acordo com alguma preferência ou interação do usuário (exemplo: mudança de paleta de cores ou tema visual).</p>
+        <p>Exemplo: se quisermos mudar a cor do link abaixo e do título, basta alterar apenas a variável que define a cor desses elementos.</p>
+    </div>
+    <p><a href="">Link Qualquer</a></p>
+</body>
+</html>

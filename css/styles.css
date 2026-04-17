@@ -1,0 +1,96 @@
+body {
+    background-color: bisque;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    width: 90%;
+}
+
+h1 {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: lighter;
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-block: 30px;
+}
+
+h2 {
+    text-transform: uppercase;
+    letter-spacing: 30px;
+    border-inline-start: purple 20px solid;
+    border-block-end: wheat 4px solid;
+
+    padding-inline-start: 30px;
+
+    margin-inline-start: 10px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 26px;
+    color: wheat;
+    text-shadow: 
+        black 10px 10px 3px,
+        blue -10px -10px 3px;
+
+    /* cor, distância horizontal, distância vertical, borrão*/
+}
+
+strong {
+    color: yellow;
+}
+
+li strong {
+    color: aquamarine;
+}
+
+p strong {
+    border: dotted 2px red;
+    text-decoration: underline blue;
+}
+
+main {
+    width: 70%;
+    margin-inline: auto;
+    background-color: white;
+    padding: 10px;
+    margin-block: 10px;
+    border-radius: 20px;
+    box-shadow: black 4px -4px;
+}
+
+a {
+    font-size: xx-large;
+    font-weight: bolder;
+}
+
+html body footer {
+    text-align: end;
+    background-color: darkred;
+    color: lightseagreen;
+    border-block-start: dashed lightskyblue 13px;
+    padding: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

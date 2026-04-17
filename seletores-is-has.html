@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seletores modernos</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        :root {
+            --cor-borda: aquamarine;
+            --cor-destaque: lightgrey;
+        }
+
+        body {
+            font-family: sans-serif;
+            padding: 2rem;
+            background-color: black;
+            color: darkolivegreen;
+        }
+
+        article {
+            background-color: darkred;
+            border: solid 2px var(--cor-borda);
+            border-radius: 12px;
+            padding: 1.5rem;
+            max-width: 400px;
+            margin-inline: auto;
+            margin-block: 2rem;
+            text-shadow:black 0px 0px 15px
+        }
+
+        img { max-width: 100%; }
+
+        a {
+            text-decoration: none;
+            background-color: var(--cor-destaque);
+            color: darkgoldenrod;
+            padding: 0.5rem;
+            border-radius: 10px;
+        }
+
+        code {
+            background-color: darkgrey;
+        }
+
+        /* formatar o descendente */
+        /* mesmo que article h2, article p, article span */
+        article :is(h2, p, span) {
+            color: lightgreen;
+        }
+
+        /* formatar o pai */
+        article:has(img) {
+            border-color: darkgoldenrod;
+        }
+
+        article:has(a:hover) {
+            box-shadow: white 0 0 20px;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Usando seletores <code>:is</code> e <code>:has</code></h1>
+    <article>
+        <h2>Exemplo 1: artigo com texto</h2>
+        <p>Aqui temos um texto qualquer</p>
+        <span>Aqui outro texto...</span>
+    </article>
+
+    <article>
+        <img src="imagens/front-end.jpg" alt="Front End Tools">
+        <h2>Exemplo 2: artigo com imagem</h2>
+        <p>Aqui temos imagem e texto...</p>
+    </article>
+
+    <article>
+        <h2>Exemplo 3: texto com link</h2>
+        <p>Text qualquer....</p>
+        <a href="">Link qualquer</a>
+    </article>
+
+    <hr>
+
+    <h2>Outro titulo...</h2>
+    <p>Outro texto...</p>
+    <span>Outro texto do span...</span>
+
+</body>
+</html>

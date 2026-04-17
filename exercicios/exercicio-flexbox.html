@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio Flexbox</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+
+        html { 
+            font-family: system-ui, sans-serif;
+        }
+        
+        body, h1, h2, p {
+            margin: 0;
+            padding: 0;
+        }
+
+        p { font-weight: 600;}
+
+        header {
+            background-color: rgb(151, 217, 243);
+            display: flex;
+            align-items: center;
+            padding-inline: 1rem;
+            justify-content: space-between;
+            height: 15vh;
+        }
+
+        nav {
+            background-color: rgb(240, 241, 155);
+            border-radius: 5px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            font-weight: 700;
+            width: 65%;
+            padding-block: 10px;
+            align-items: center;
+            span { margin-inline: 20px; }
+        }
+
+        body { background-color: white; }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            border: solid 1px lightgrey;
+            padding-inline: 10px;
+            padding-block: 15px;
+            width: 225px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="title">
+            <h1>Exercício Flexbox</h1>
+        </div>
+        <nav>
+            <span>Início</span>
+            <span>Notícias</span>
+            <span>Cursos</span>
+            <span>Contato</span>
+        </nav>
+    </header>
+
+    <main class="cards">
+        <article class="card">
+            <h2>Nova IA no mercado</h2>
+            <p>Tecnologia promete revolucionar o setor.</p>
+        </article>
+
+        <article class="card">
+            <h2>CSS Moderno</h2>
+            <p>Novos recursos chegam aos navegadores.</p>
+        </article>
+
+        <article class="card">
+            <h2>JavaScript 2026</h2>
+            <p>Atualizações e melhores práticas.</p>
+        </article>
+
+        <article class="card">
+            <h2>Frameworks em alta</h2>
+            <p>Quais tecnologias dominarão o mercado.</p>
+        </article>
+    </main>
+    
+</body>
+</html>

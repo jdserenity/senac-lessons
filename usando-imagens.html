@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Trabalhando com imagens</h1>
+    <hr>
+    <h2>Formatos mais comuns</h2>
+    <dl>
+        <dt>JPEG/JPG</dt>
+            <dd>Utilizando principalmente para fotos em geral com milhões de cores e compressão.</dd>
+        <dt>GIF</dt>
+            <dd>Voltando para desenhos/ilustrações de poucas cores. Suporta também animação e transparência.</dd>
+        <dt>PNG</dt>
+            <dd>Usado também para fotos com milhões de cores, com compressão e <b>suporte a transparência</b>.</dd>
+        <dt>WebP</dt>
+            <dd>Formato mais moderno, com suporte a milhões de cores, transparência e animação.</dd>
+        <dt>SVG</dt>
+            <dd>Formato vetorial, ou seja, não tem problemas com redimensionamento. Muito comum para uso em logotipos e desenhos.</dd>
+    </dl>
+
+    <hr>
+
+    <h2>Exemplos</h2>
+    
+    <h3>Tags e atributos</h3>
+ 
+    <!-- Sobre os atributos
+    src -> indica o caminho e o arquivo que será exibido
+    alt -> texto alternativo descrevendo brevemente a imagem (muito importante para a acessibilidade da imagem) 
+    -->
+    
+    <img src="imagens/pink-floyd.jpg" alt="Integrantes da banda Pink Floyd acenando para o público" width="600" height="375">
+    
+    <h3>Imagens dentro de outras tags</h3>
+    
+    <p>
+        <img src="imagens/logo-php.jpg" alt="Logotipo da linguagem PHP">
+    </p>
+
+    <!-- Havendo espaço na tela, as imagens aparecem lado a lado -->
+    <div>
+        <img src="imagens/logo-html5.png" alt="Logotipo da linguagem HTML">
+        <img src="imagens/logo-css3.gif" alt="Logotipo da linguagem CSS3">
+        <img src="imagens/logo-javascript.gif" alt="Logotipo da linguagem JavaScript">
+    </div>
+
+    <!-- Nesta estrutura, mesmo que tenha espaço na tela, as imagens ficarão uma abaixo da outra. -->
+    <div><img src="imagens/logo-html5.png" alt="Logotipo da linguagem HTML"></div>
+    <div><img src="imagens/logo-css3.gif" alt="Logotipo da linguagem CSS3"></div>
+    <div><img src="imagens/logo-javascript.gif" alt="Logotipo da linguagem JavaScript"></div>
+    
+    <hr>
+
+    <!-- Havendo espaço, fica lado a lado. Acabou o espaço? O layout "quebra", fazendo com que as imagens fiquem uma abaixo da outra. -->
+    <div>
+        <img src="imagens/dedos.jpg" alt="">
+        <img src="imagens/pacoca.jpg" alt="">
+        <img src="imagens/ideias.jpg" alt="">
+    </div>
+
+    <!-- HTML5: com semântica (a imagem tem relação com a legenda, e vice-versa) -->
+    <figure>
+        <img src="imagens/stonehenge.jpg" alt="">
+        <figcaption>
+            Foto tirada pela fotógrafia Pérola Cavalcante
+        </figcaption>
+    </figure>
+    
+    <!-- Antes do HTML5: um bloco genérico, com imagem e texto qualquer -->
+    <div>
+        <img src="imagens/stonehenge.jpg" alt="">
+        <p>Foto tirada pela fotógrafia Pérola Cavalcante</p>
+    </div>
+
+    <figure>
+        <img src="imagens/logo-php.jpg" alt="">
+        <img src="imagens/logo-mysql.gif" alt="">
+        <figcaption>Tecnologias do Back-End</figcaption>
+    </figure>
+
+    <h4>Exemplo: tutorial de JavaScript</h4>
+    <!-- Aqui temos uma ilustração de código, com um contexto dado pelo figure/figcaption -->
+    <figure>
+        <pre>
+            <code>(nota1, nota2) => (nota + nota2) / 2</code>
+        </pre>
+        <figcaption>
+            Função JavaScript que recebe 2 parâmetros e realiza o cálculo matemático de média.
+        </figcaption>
+    </figure>
+
+    <hr>
+
+    <h3>WebP vs JPG</h3>
+    <img src="imagens/montanhas.webp" alt="">
+    <img src="imagens/montanhas.jpg" alt="">
+    <!-- Se possível, priorize o formato WebP por ser mais moderno e otimizado (melhor peso vs qualidade), além de suportar transparência e animação. -->
+
+    <h3>SVG: formato de vetor para a web</h3>
+    <img src="imagens/black-cat.png" alt="">
+    <img src="imagens/black-cat.svg" alt="">
+   
+    
+</body>
+</html>
