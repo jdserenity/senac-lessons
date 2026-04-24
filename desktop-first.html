@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desktop First</title>
+    <style>
+        *, *::after, *::before { box-sizing: border-box; margin: 0; padding: 0; }
+        html { font-size: 18px; }
+
+        body { font-family: system-ui, sans-serif; background-color: darkblue; }
+
+        span {
+            background-color: blue;
+            color: white;
+            padding: 4px;
+        }
+
+        .container {
+            background-color: white;
+            width: 95%;
+            max-width: 700px;
+            margin-inline: auto;
+            margin-block-start: 0.5rem;
+            padding: 0.5rem;
+        }
+
+        h1 { font-size: 1.6rem; color: darkblue; }
+
+        h2 { font-size: 1.3rem; }
+        p { font-size: 1.1rem; }
+
+        ul {
+            display: flex;
+            gap: 15px;
+        }
+
+        li {
+            border-radius: 10px;
+            border-style: solid;
+            border-color: black;
+            border-width: 2px;
+            list-style-type: none;
+            background-color: rgb(253, 242, 139);
+            text-align: center;
+        }
+
+        @media (max-width: 800px) {
+            html { font-size: 16px; }
+            .container { max-width: auto; }
+            ul, li { all: unset; display: block; list-style-type: disc; }
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Media Queries - <span>Desktop First</span></h1>
+        <h2>Conceito</h2>
+        <p>Media Queries são regras especiais em que criamos alterações na página de acordo com determinadas condições (exemplo: tamanho da tela).</p>
+        <p>Essa alterações ocorrem com a configuração de <b>breakpoints</b>.</p>
+        <p>As media queries são aplicadas de acordo com a estratégia usada para design responsive, podendo ser:</p>
+        <ul>
+            <li>Mobile First: do pequeno para o grande</li>
+            <li><b>Desktop First</b>: do grande para o pequeno</li>
+        </ul>
+    </div>
+</body>
+</html>
